@@ -43,3 +43,4 @@ out/
 .env
 db.properties
 config.properties.idea/dataSources.xml
+.idea/dataSources.xml
