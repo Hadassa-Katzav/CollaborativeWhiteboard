@@ -42,4 +42,4 @@ build/
 out/
 .env
 db.properties
-config.properties
+config.properties.idea/dataSources.xml
